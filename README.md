@@ -1,1 +1,1 @@
-# Student-Management-System.github.io
+# Student-Management-System
